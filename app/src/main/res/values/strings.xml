@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Hi-Res Studio</string>
+    <string name="xposed_description">Hi-Res Voice Recorder, EQ Studio, Live Headphone Monitor &amp; Virtual Stream Audio Routing.</string>
+    <string name="notif_channel_name">Audio Engine</string>
+    <string name="notif_channel_desc">Active status while recording, monitoring, or streaming audio.</string>
+    <string name="notif_title">Hi-Res Studio Active</string>
+    <string name="notif_stop">Stop</string>
+    <string name="notif_mute">Mute</string>
+    <string name="notif_unmute">Unmute</string>
+</resources>
